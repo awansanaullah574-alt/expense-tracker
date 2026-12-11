@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:background="@color/backgroundColor">
+
+    <TextView
+        android:id="@+id/tvExpenseTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Food"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/textColor"/>
+
+    <TextView
+        android:id="@+id/tvExpenseAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rs. 500"
+        android:textSize="16sp"
+        android:textColor="@color/textColor"/>
+
+    <TextView
+        android:id="@+id/tvExpenseCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Category: Food"
+        android:textSize="14sp"
+        android:textColor="@color/textColor"/>
+
+</LinearLayout>
